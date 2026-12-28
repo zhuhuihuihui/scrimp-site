@@ -10,3 +10,20 @@ footer{margin-top:72px;color:var(--ash);font-size:14px}
 .shot{display:block;width:100%;max-width:360px;margin:36px auto;border-radius:24px}
 h3{font-weight:400;font-size:18px;margin:24px 0 4px;color:#fff}ol{padding-left:22px}
 table{width:100%;border-collapse:collapse;margin:16px 0;font-size:15px}th,td{text-align:left;padding:7px 8px;border-bottom:1px solid #2a2824}th{color:#fff;font-weight:400}
+:focus-visible{outline:3px solid var(--brass);outline-offset:2px}
+.calc{margin:24px 0;font-family:-apple-system,system-ui,sans-serif;font-size:16px}
+.calc input,.calc select{font:inherit;min-height:44px;width:100%;padding:8px 10px;border-radius:8px;border:1px solid #4a4740;background:var(--plate);color:#fff}
+.calc label{display:block;font-size:13px;color:#a8a399;margin-bottom:3px}
+.calc button{font:inherit;font-weight:600;min-height:44px;padding:9px 16px;border-radius:10px;border:1px solid #4a4740;background:transparent;color:var(--brass);cursor:pointer}
+.calc button.pri{background:var(--brass);color:#0a0a0a;border-color:var(--brass)}
+.calc .bar{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px;margin-bottom:14px}
+.calc .sum{padding:16px;border-radius:12px;background:var(--plate);border:1px solid #2a2824;margin:14px 0}
+.calc .sum .big{font-size:30px;color:#fff;font-variant-numeric:tabular-nums}.calc .over{color:#ff9d8a}.calc .under{color:#9fe0a8}
+.meal{padding:14px;border-radius:12px;border:1px solid #2a2824;margin:14px 0;background:#100f0d}
+.meal .hd{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr) minmax(0,1fr);gap:8px}
+.ln{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1fr) 44px;gap:6px;align-items:end;padding:8px 0;border-bottom:1px solid #2a2824}
+.ln .nm{grid-column:1/-1}.ln .x{padding:0;min-width:44px}.ln .lc{grid-column:1/-1;font-size:14px;color:#a8a399;font-variant-numeric:tabular-nums}
+.meal .tot{margin-top:10px;color:#fff;font-variant-numeric:tabular-nums}.meal .row,.calc .row{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.hint{font-size:14px;color:#a8a399}
+.cta{margin:40px 0 0;padding:20px;border:1px solid #2a2824;border-radius:12px}
+.calc input,.calc select{min-width:0}

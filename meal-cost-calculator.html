@@ -1,0 +1,185 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Meal Cost Calculator: Cost per Serving and per Week</title>
+<meta name="description" content="Free meal cost calculator: enter ingredient prices and amounts used to get the cost per meal, per serving and a weekly total against your budget.">
+<link rel="canonical" href="https://scottzhu.com/scrimp-site/meal-cost-calculator.html">
+<meta name="apple-itunes-app" content="app-id=6819533583">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Scott Zhu Apps">
+<meta property="og:title" content="Meal Cost Calculator: Cost per Serving and per Week">
+<meta property="og:description" content="Free meal cost calculator: enter ingredient prices and amounts used to get the cost per meal, per serving and a weekly total against your budget.">
+<meta property="og:url" content="https://scottzhu.com/scrimp-site/meal-cost-calculator.html"><meta property="og:image" content="https://scottzhu.com/scrimp-site/shot.jpg">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Meal Cost Calculator: Cost per Serving and per Week">
+<meta name="twitter:description" content="Free meal cost calculator: enter ingredient prices and amounts used to get the cost per meal, per serving and a weekly total against your budget."><meta name="twitter:image" content="https://scottzhu.com/scrimp-site/shot.jpg">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "WebApplication",
+ "name": "Meal Cost Calculator",
+ "url": "https://scottzhu.com/scrimp-site/meal-cost-calculator.html",
+ "description": "Free meal cost calculator: enter ingredient prices and amounts used to get the cost per meal, per serving and a weekly total against your budget.",
+ "applicationCategory": "LifestyleApplication",
+ "operatingSystem": "Any",
+ "browserRequirements": "Requires JavaScript.",
+ "isAccessibleForFree": true,
+ "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
+ "author": {"@type": "Person", "name": "Scott Zhu", "url": "https://scottzhu.com/"}
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {"@type": "Question", "name": "How do I calculate the cost of a meal?", "acceptedAnswer": {"@type": "Answer", "text": "For each ingredient, divide the package price by the package size and multiply by the amount the recipe uses. Add the ingredients up for the meal, then divide by the number of servings for the cost per serving."}},
+  {"@type": "Question", "name": "What units should I use?", "acceptedAnswer": {"@type": "Answer", "text": "Any unit, as long as the package size and the amount used are in the same one: ounces and ounces, grams and grams, or count and count. Leave the package size empty if the price is already per unit."}},
+  {"@type": "Question", "name": "Why is the shopping cost higher than the meal cost?", "acceptedAnswer": {"@type": "Answer", "text": "The meal cost counts only what you use. The shopping cost counts the whole packages you have to buy. The difference is food left over for another meal."}},
+  {"@type": "Question", "name": "Is my data saved?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, in this browser's local storage only. Nothing is sent anywhere. Clearing site data or using another browser starts empty."}},
+  {"@type": "Question", "name": "What is a good cost per serving for a cheap dinner?", "acceptedAnswer": {"@type": "Answer", "text": "Many budget dinners made from rice, beans, eggs, lentils or pasta come in under $1.50 a serving in the US; the cheapest recipes in the Scrimp app start at $0.81 a plate."}}
+ ]
+}
+</script>
+</head><body><main>
+<nav><a href="./">Scrimp</a><a href="meal-cost-calculator.html">Meal cost calculator</a><a href="cheap-dinner-ideas.html">Cheap dinners</a><a href="support">Support</a></nav>
+<p class="k">Free tool · works in your browser</p>
+<h1>Meal cost calculator</h1>
+<p>Find out what a meal really costs: per meal, per serving, and per week against your grocery budget.</p>
+
+<section class="calc" aria-label="Meal cost calculator">
+<div class="bar">
+<div><label for="budget">Weekly food budget</label><input id="budget" inputmode="decimal" placeholder="e.g. 60" autocomplete="off"></div>
+<div><label for="cur">Currency</label><select id="cur"><option value="$">$</option><option value="€">€</option><option value="£">£</option><option value="¥">¥</option><option value="₹">₹</option><option value="">none</option></select></div>
+</div>
+<div class="sum" aria-live="polite"><div class="hint">This week</div><div class="big" id="wk">$0.00</div><div id="wkb" class="hint"></div><div id="wks" class="hint"></div></div>
+<div id="meals"></div>
+<div class="row"><button type="button" class="pri" id="addMeal">Add a meal</button><button type="button" id="example">Load an example</button><button type="button" id="clear">Clear all</button></div>
+<p class="hint">Saved in this browser only (local storage). Nothing is sent anywhere.</p>
+</section>
+
+<h2>How to use the calculator</h2>
+<ol><li>Add a meal and give it a name, the number of servings it makes, and how many times you'll cook it this week.</li>
+<li>For each ingredient, enter the price you pay, the package size, and the amount the recipe uses. Use the same unit for both: a 32 oz bag of rice and 8 oz used, or a dozen eggs (12) and 4 used. If the price is already per item or per pound, leave the package size empty and enter how many you use.</li>
+<li>The cost of each line, the meal and each serving update as you type. Add your other dinners the same way.</li>
+<li>Enter your weekly food budget at the top to see how much is left, or how far over you are.</li></ol>
+<h2>What the numbers mean</h2>
+<p><strong>Meal cost</strong> is the cost of what the recipe uses: price ÷ package size × amount used, added up over the ingredients. Half a $2.50 bag of beans costs $1.25 in the meal. <strong>Per serving</strong> is the meal cost divided by the servings it makes. <strong>Shopping</strong> is what you would pay at the till for that meal alone, rounded up to whole packages; the difference between the two is food you still have for another meal, which is why planning leftovers into the week saves money.</p>
+<p><strong>This week</strong> adds each meal's cost times the number of times you cook it. With a budget set, you see what's left or how much you're over, and the average cost per serving across every serving you've planned. Staples you use a pinch of, like oil or salt, cost little per meal; add them if you want an exact figure, or skip them for a quick one. For ideas that come in under $1 a plate, see <a href="cheap-dinner-ideas.html">the 15 cheapest dinners in Scrimp</a>.</p>
+
+<h2>FAQ</h2>
+<h3>How do I calculate the cost of a meal?</h3>
+<p>For each ingredient, divide the package price by the package size and multiply by the amount the recipe uses. Add the ingredients up for the meal, then divide by the number of servings for the cost per serving.</p>
+<h3>What units should I use?</h3>
+<p>Any unit, as long as the package size and the amount used are in the same one: ounces and ounces, grams and grams, or count and count. Leave the package size empty if the price is already per unit.</p>
+<h3>Why is the shopping cost higher than the meal cost?</h3>
+<p>The meal cost counts only what you use. The shopping cost counts the whole packages you have to buy. The difference is food left over for another meal.</p>
+<h3>Is my data saved?</h3>
+<p>Yes, in this browser's local storage only. Nothing is sent anywhere. Clearing site data or using another browser starts empty.</p>
+<h3>What is a good cost per serving for a cheap dinner?</h3>
+<p>Many budget dinners made from rice, beans, eggs, lentils or pasta come in under $1.50 a serving in the US; the cheapest recipes in the Scrimp app start at $0.81 a plate.</p>
+
+<div class="cta"><h2 style="margin-top:0">Get the full version on iPhone</h2><p><strong>Scrimp</strong> skips the typing: its 120 recipes already carry ingredient prices (US national averages, so treat totals as close estimates). Set your household size and weekly budget and it plans seven dinners that fit, writes the grocery list by aisle rounded to the packages you buy, and plans around what's in your pantry. Free to download with three free plans; Scrimp Unlimited is a one-time purchase for unlimited weeks, pantry mode and swaps, and removes the banner ad. No account, no subscription.</p><p><a class="btn" href="https://apps.apple.com/app/id6819533583?ct=web-scrimp-tool">Get Scrimp on the App Store</a></p></div>
+<p><a href="./">← Scrimp budget meal planner</a> · <a href="cheap-dinner-ideas.html">Cheap dinner ideas</a></p>
+<footer>© 2026 Scott Zhu · <a href="privacy">Privacy</a> · <a href="support">Support</a> · <a href="https://scottzhu.com/apps.html">More apps</a></footer></main>
+<script src="mealcost.js"></script>
+<script>
+(function () {
+  'use strict';
+  var C = window.MealCost, $ = function (id) { return document.getElementById(id); }, KEY = 'scrimp.web.mealcost';
+  var st = { budget: '', cur: '$', meals: [] }, uid = 0;
+  try { var s = JSON.parse(localStorage.getItem(KEY) || 'null'); if (s && Array.isArray(s.meals)) st = s; } catch (e) {}
+  function save() { try { localStorage.setItem(KEY, JSON.stringify(st)); } catch (e) {} }
+  function blankLine() { return { name: '', price: '', pkg: '', use: '' }; }
+  function blankMeal() { return { name: '', servings: '4', times: '1', lines: [blankLine(), blankLine()] }; }
+  function m$(v) { return C.money(v, st.cur); }
+  function el(tag, attrs, kids) {
+    var e = document.createElement(tag);
+    for (var k in attrs) { if (k === 'text') e.textContent = attrs[k]; else e.setAttribute(k, attrs[k]); }
+    (kids || []).forEach(function (c) { e.appendChild(c); });
+    return e;
+  }
+  function field(labelText, value, onInput, opts) {
+    var id = 'f' + (++uid), wrap = el('div', opts && opts.cls ? { class: opts.cls } : {});
+    wrap.appendChild(el('label', { for: id, text: labelText }));
+    var inp = el('input', { id: id, autocomplete: 'off', inputmode: opts && opts.text ? 'text' : 'decimal' });
+    if (opts && opts.ph) inp.placeholder = opts.ph;
+    inp.value = value; inp.addEventListener('input', function () { onInput(inp.value); save(); totals(); });
+    wrap.appendChild(inp); return wrap;
+  }
+  var refs = [];
+  function render(focusSel) {
+    var box = $('meals'); box.textContent = ''; refs = [];
+    st.meals.forEach(function (m, mi) {
+      var r = { lines: [] }, card = el('div', { class: 'meal', role: 'group', 'aria-label': 'Meal ' + (mi + 1) });
+      var hd = el('div', { class: 'hd' });
+      hd.appendChild(field('Meal', m.name, function (v) { m.name = v; }, { text: true, ph: 'e.g. Bean tacos' }));
+      hd.appendChild(field('Servings', m.servings, function (v) { m.servings = v; }));
+      hd.appendChild(field('Times / week', m.times, function (v) { m.times = v; }));
+      card.appendChild(hd);
+      m.lines.forEach(function (l, li) {
+        var ln = el('div', { class: 'ln' });
+        ln.appendChild(field('Ingredient', l.name, function (v) { l.name = v; }, { text: true, cls: 'nm', ph: 'e.g. Black beans, can' }));
+        ln.appendChild(field('Price', l.price, function (v) { l.price = v; }, { ph: '0.99' }));
+        ln.appendChild(field('Package size', l.pkg, function (v) { l.pkg = v; }, { ph: 'blank = per unit' }));
+        ln.appendChild(field('Amount used', l.use, function (v) { l.use = v; }, { ph: '1' }));
+        var x = el('button', { type: 'button', class: 'x', 'aria-label': 'Remove ingredient ' + (li + 1), text: '×' });
+        x.addEventListener('click', function () { m.lines.splice(li, 1); save(); render(); });
+        ln.appendChild(x);
+        var lc = el('div', { class: 'lc' }); ln.appendChild(lc); r.lines.push(lc);
+        card.appendChild(ln);
+      });
+      r.tot = el('div', { class: 'tot', 'aria-live': 'polite' }); card.appendChild(r.tot);
+      var row = el('div', { class: 'row' });
+      var add = el('button', { type: 'button', text: 'Add ingredient' });
+      add.addEventListener('click', function () { m.lines.push(blankLine()); save(); render({ meal: mi, line: true }); });
+      var rm = el('button', { type: 'button', text: 'Remove meal' });
+      rm.addEventListener('click', function () { if (!mealHasData(m) || confirm('Remove this meal?')) { st.meals.splice(mi, 1); save(); render(); } });
+      row.appendChild(add); row.appendChild(rm); card.appendChild(row);
+      box.appendChild(card); refs.push(r);
+    });
+    totals();
+    if (focusSel) {
+      var card = box.children[focusSel.meal], f = null;
+      if (card) { var lns = card.querySelectorAll('.ln'); f = focusSel.line && lns.length ? lns[lns.length - 1].querySelector('input') : card.querySelector('input'); }
+      if (f) f.focus();
+    }
+  }
+  function mealHasData(m) { return m.name || m.lines.some(function (l) { return l.name || l.price || l.use; }); }
+  function totals() {
+    st.meals.forEach(function (m, mi) {
+      var r = refs[mi]; if (!r) return;
+      m.lines.forEach(function (l, li) {
+        var c = C.lineCost(l), sh = C.lineShop(l);
+        r.lines[li].textContent = (C.num(l.price) && C.num(l.use)) ? 'Cost in this meal ' + m$(c) + (C.num(l.pkg) ? ' · buy ' + Math.ceil(C.num(l.use) / C.num(l.pkg) - 1e-9) + ' × package = ' + m$(sh) : '') : '';
+      });
+      var sv = C.num(m.servings);
+      r.tot.textContent = 'Meal ' + m$(C.mealCost(m)) + (sv ? ' · ' + m$(C.perServing(m)) + ' per serving' : '') + ' · shopping ' + m$(C.mealShop(m));
+    });
+    var w = C.week(st.meals, st.budget);
+    $('wk').textContent = m$(w.total);
+    var b = $('wkb'); b.className = 'hint';
+    if (w.left === null) b.textContent = 'Enter a budget to see what is left.';
+    else if (w.left >= 0) { b.textContent = m$(w.left) + ' left of ' + m$(w.budget); b.className = 'under'; }
+    else { b.textContent = m$(-w.left) + ' over a ' + m$(w.budget) + ' budget'; b.className = 'over'; }
+    $('wks').textContent = w.servings ? w.servings + ' servings planned · ' + m$(w.perServing) + ' per serving on average' : '';
+  }
+  $('budget').value = st.budget; $('cur').value = st.cur;
+  $('budget').addEventListener('input', function () { st.budget = this.value; save(); totals(); });
+  $('cur').addEventListener('change', function () { st.cur = this.value; save(); totals(); });
+  $('addMeal').addEventListener('click', function () { st.meals.push(blankMeal()); save(); render({ meal: st.meals.length - 1 }); });
+  $('example').addEventListener('click', function () {
+    if (st.meals.some(mealHasData) && !confirm('Replace your meals with the example?')) return;
+    st.meals = [
+      { name: 'Black bean tacos', servings: '4', times: '1', lines: [
+        { name: 'Corn tortillas (30)', price: '2.49', pkg: '30', use: '12' }, { name: 'Black beans, 15 oz can', price: '0.99', pkg: '', use: '2' },
+        { name: 'Onion', price: '0.89', pkg: '', use: '1' }, { name: 'Shredded cheese, 8 oz', price: '2.79', pkg: '8', use: '4' }, { name: 'Salsa, 16 oz', price: '2.29', pkg: '16', use: '6' }] },
+      { name: 'Egg fried rice', servings: '4', times: '2', lines: [
+        { name: 'Long-grain rice, 32 oz', price: '2.79', pkg: '32', use: '12' }, { name: 'Eggs (12)', price: '3.29', pkg: '12', use: '4' },
+        { name: 'Frozen peas, 12 oz', price: '1.49', pkg: '12', use: '6' }, { name: 'Soy sauce, 15 oz', price: '2.49', pkg: '15', use: '1' }] }];
+    if (!st.budget) { st.budget = '60'; $('budget').value = '60'; }
+    save(); render();
+  });
+  $('clear').addEventListener('click', function () { if (confirm('Clear every meal and the budget?')) { st = { budget: '', cur: st.cur, meals: [] }; $('budget').value = ''; save(); render(); } });
+  if (!st.meals.length) st.meals.push(blankMeal());
+  render();
+})();
+</script>
+</body></html>
