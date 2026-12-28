@@ -1,0 +1,153 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>食費計算ツール：1 人分と 1 週間の費用を計算</title>
+<meta name="description" content="無料の食費計算ツール。材料の値段と使う量を入れると、1 食あたり、1 人分あたりの費用と、予算と比べた 1 週間の合計がわかります。">
+<meta name="apple-itunes-app" content="app-id=6819533583">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Scott Zhu Apps">
+<meta property="og:title" content="食費計算ツール：1 人分と 1 週間の費用を計算"><meta property="og:description" content="無料の食費計算ツール。材料の値段と使う量を入れると、1 食あたり、1 人分あたりの費用と、予算と比べた 1 週間の合計がわかります。">
+<meta property="og:url" content="https://scottzhu.com/scrimp-site/ja/meal-cost-calculator.html"><meta property="og:image" content="https://scottzhu.com/scrimp-site/shot.jpg">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="食費計算ツール：1 人分と 1 週間の費用を計算">
+<meta name="twitter:description" content="無料の食費計算ツール。材料の値段と使う量を入れると、1 食あたり、1 人分あたりの費用と、予算と比べた 1 週間の合計がわかります。"><meta name="twitter:image" content="https://scottzhu.com/scrimp-site/shot.jpg">
+<!--hreflang--><link rel="canonical" href="https://scottzhu.com/scrimp-site/ja/meal-cost-calculator.html"><link rel="alternate" hreflang="en" href="https://scottzhu.com/scrimp-site/meal-cost-calculator.html"><link rel="alternate" hreflang="de" href="https://scottzhu.com/scrimp-site/de/meal-cost-calculator.html"><link rel="alternate" hreflang="es" href="https://scottzhu.com/scrimp-site/es/meal-cost-calculator.html"><link rel="alternate" hreflang="fr" href="https://scottzhu.com/scrimp-site/fr/meal-cost-calculator.html"><link rel="alternate" hreflang="ja" href="https://scottzhu.com/scrimp-site/ja/meal-cost-calculator.html"><link rel="alternate" hreflang="ko" href="https://scottzhu.com/scrimp-site/ko/meal-cost-calculator.html"><link rel="alternate" hreflang="zh-Hans" href="https://scottzhu.com/scrimp-site/zh-hans/meal-cost-calculator.html"><link rel="alternate" hreflang="zh-Hant" href="https://scottzhu.com/scrimp-site/zh-hant/meal-cost-calculator.html"><link rel="alternate" hreflang="x-default" href="https://scottzhu.com/scrimp-site/meal-cost-calculator.html"><meta property="og:locale" content="ja_JP"><meta property="og:locale:alternate" content="en_US"><meta property="og:locale:alternate" content="de_DE"><meta property="og:locale:alternate" content="es_ES"><meta property="og:locale:alternate" content="fr_FR"><meta property="og:locale:alternate" content="ko_KR"><meta property="og:locale:alternate" content="zh_CN"><meta property="og:locale:alternate" content="zh_TW"><!--/hreflang-->
+<link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "食費計算ツール", "url": "https://scottzhu.com/scrimp-site/ja/meal-cost-calculator.html", "description": "無料の食費計算ツール。材料の値段と使う量を入れると、1 食あたり、1 人分あたりの費用と、予算と比べた 1 週間の合計がわかります。", "applicationCategory": "LifestyleApplication", "operatingSystem": "Any", "browserRequirements": "JavaScript が必要", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Person", "name": "Scott Zhu", "alternateName": "建慧 朱", "url": "https://scottzhu.com/"}, "inLanguage": "ja"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "ja", "mainEntity": [{"@type": "Question", "name": "1 食の費用はどう計算しますか？", "acceptedAnswer": {"@type": "Answer", "text": "1 食の費用は、材料ごとにパックの値段を内容量で割り、レシピで使う量を掛けて求めます。料理の材料をすべて足し、何人分かで割ると 1 人分の費用になります。"}}, {"@type": "Question", "name": "単位は何を使えばいいですか？", "acceptedAnswer": {"@type": "Answer", "text": "内容量と使う量が同じ単位なら、どの単位でもかまいません。グラムとグラム、ミリリットルとミリリットル、個数と個数のようにそろえてください。値段がすでに 1 個あたりなら、内容量は空欄にします。"}}, {"@type": "Question", "name": "買い物の費用が料理の費用より高いのはなぜですか？", "acceptedAnswer": {"@type": "Answer", "text": "料理の費用は使う分だけを数えます。買い物の費用は、買わなければならないパック全体を数えます。その差は、別の料理に使える残りの食材です。"}}, {"@type": "Question", "name": "入力したデータは保存されますか？", "acceptedAnswer": {"@type": "Answer", "text": "はい、入力したデータはこのブラウザのローカルストレージだけに保存されます。どこにも送信されません。サイトのデータを消したり別のブラウザを使ったりすると、空の状態から始まります。"}}, {"@type": "Question", "name": "安い晩ごはんの 1 人分の費用はどのくらいが目安ですか？", "acceptedAnswer": {"@type": "Answer", "text": "米、豆、卵、レンズ豆、パスタを使った節約夕食の多くは、米国では 1 人分 1.50 ドル未満です。Scrimp アプリでいちばん安いレシピは 1 皿 0.81 ドルからです（米国の平均価格）。日本の値段は違うので、上の計算ツールで自分の値段を計算してください。"}}]}</script>
+</head><body><main>
+<nav><a href="./">Scrimp</a><a href="meal-cost-calculator.html">食費計算ツール</a><a href="cheap-dinner-ideas.html">安い晩ごはん</a><a href="../support">サポート</a><a href="../privacy">プライバシー</a></nav>
+<p class="k">無料ツール · ブラウザで動作</p>
+<h1>食費計算ツール</h1>
+<p>1 食にいくらかかっているのかを、1 品ごと、1 人分ごと、1 週間ごとに、食費の予算と比べて確かめましょう。</p>
+
+<section class="calc" aria-label="食費計算ツール">
+<div class="bar">
+<div><label for="budget">1 週間の食費の予算</label><input id="budget" inputmode="decimal" placeholder="例：7000" autocomplete="off"></div>
+<div><label for="cur">通貨</label><select id="cur"><option value="円">円</option><option value="$">$</option><option value="€">€</option><option value="">なし</option></select></div>
+</div>
+<div class="sum" aria-live="polite"><div class="hint">今週</div><div class="big" id="wk">0円</div><div id="wkb" class="hint"></div><div id="wks" class="hint"></div></div>
+<div id="meals"></div>
+<div class="row"><button type="button" class="pri" id="addMeal">料理を追加</button><button type="button" id="example">例を読み込む</button><button type="button" id="clear">すべて消去</button></div>
+<p class="hint">このブラウザの中だけに保存されます（ローカルストレージ）。どこにも送信されません。</p>
+</section>
+
+<h2>使い方</h2>
+<ol><li>料理を追加して、名前、何人分できるか、今週何回作るかを入れます。</li>
+<li>材料ごとに、払った値段、パックの内容量、レシピで使う量を入れます。どちらも同じ単位にしてください。たとえば米 5 kg 袋なら 5000 と 450 g 使用、卵 10 個入りなら 10 と 4 個使用です。値段がすでに 1 個あたりや 100 g あたりなら、内容量は空欄にして使う量を入れます。</li>
+<li>入力するたびに、各行、料理、1 人分の費用が更新されます。ほかの夕食も同じように追加します。</li>
+<li>上に 1 週間の食費の予算を入れると、残りがいくらか、いくらオーバーかがわかります。</li></ol>
+<h2>数字の意味</h2>
+<p><strong>料理</strong>はレシピで使う分の費用です。値段 ÷ 内容量 × 使う量を、すべての材料で合計します。300 円の豆を半袋使えば、料理での費用は 150 円です。<strong>1 人分</strong>は料理の費用を何人分かで割ったものです。<strong>買い物</strong>はその料理のためだけにレジで払う金額で、パック単位に切り上げます。2 つの差は別の料理に使える残りの食材なので、残り物を 1 週間の献立に組み込むと節約になります。</p>
+<p><strong>今週</strong>は、各料理の費用に作る回数を掛けて合計したものです。予算を入れると、残りやオーバー額と、予定しているすべての食事の 1 人分の平均費用がわかります。油や塩のように少しずつ使う基本調味料は 1 品あたりではわずかです。正確に知りたいときは入れ、ざっと知りたいときは省きましょう。1 皿 1 ドル未満のアイデアは<a href="cheap-dinner-ideas.html">Scrimp でいちばん安い晩ごはん 15 品</a>をご覧ください。</p>
+
+<h2>よくある質問</h2>
+<h3>1 食の費用はどう計算しますか？</h3>
+<p>1 食の費用は、材料ごとにパックの値段を内容量で割り、レシピで使う量を掛けて求めます。料理の材料をすべて足し、何人分かで割ると 1 人分の費用になります。</p>
+<h3>単位は何を使えばいいですか？</h3>
+<p>内容量と使う量が同じ単位なら、どの単位でもかまいません。グラムとグラム、ミリリットルとミリリットル、個数と個数のようにそろえてください。値段がすでに 1 個あたりなら、内容量は空欄にします。</p>
+<h3>買い物の費用が料理の費用より高いのはなぜですか？</h3>
+<p>料理の費用は使う分だけを数えます。買い物の費用は、買わなければならないパック全体を数えます。その差は、別の料理に使える残りの食材です。</p>
+<h3>入力したデータは保存されますか？</h3>
+<p>はい、入力したデータはこのブラウザのローカルストレージだけに保存されます。どこにも送信されません。サイトのデータを消したり別のブラウザを使ったりすると、空の状態から始まります。</p>
+<h3>安い晩ごはんの 1 人分の費用はどのくらいが目安ですか？</h3>
+<p>米、豆、卵、レンズ豆、パスタを使った節約夕食の多くは、米国では 1 人分 1.50 ドル未満です。Scrimp アプリでいちばん安いレシピは 1 皿 0.81 ドルからです（米国の平均価格）。日本の値段は違うので、上の計算ツールで自分の値段を計算してください。</p>
+
+<div class="cta"><h2 style="margin-top:0">iPhone 用の完全版</h2><p><strong>Scrimp</strong> なら入力の手間がいりません。120 品のレシピには最初から材料の値段が入っています（米国の全国平均価格・ドル建てなので、合計は目安です）。人数と週の予算を決めると、予算に合う夕食 7 日分の献立を立て、買うパック単位に切り上げた買い物リストを売り場ごとに作り、家のストックも生かします。無料ダウンロードで 3 回分の献立が無料。Scrimp Unlimited は、週の献立の無制限、ストックモード、料理の入れ替えのための買い切りで、バナー広告も消えます。アカウントもサブスクリプションも不要です。</p><p><a class="btn" href="https://apps.apple.com/app/id6819533583?ct=web-scrimp-ja">Scrimp を App Store からダウンロード</a></p></div>
+<p><a href="./">← Scrimp 節約献立プランナー</a> · <a href="cheap-dinner-ideas.html">安い晩ごはんのアイデア</a></p>
+<footer>© 2026 Scott Zhu (App Store の開発者名: 建慧 朱) · <a href="../privacy">プライバシー</a> · <a href="../support">サポート</a> · <a href="https://scottzhu.com/apps.html">ほかのアプリ</a><!--langs--><br><span class="langs"><a href="../meal-cost-calculator.html" hreflang="en" lang="en">English</a> · <a href="../de/meal-cost-calculator.html" hreflang="de" lang="de">Deutsch</a> · <a href="../es/meal-cost-calculator.html" hreflang="es" lang="es">Español</a> · <a href="../fr/meal-cost-calculator.html" hreflang="fr" lang="fr">Français</a> · <span lang="ja" aria-current="page">日本語</span> · <a href="../ko/meal-cost-calculator.html" hreflang="ko" lang="ko">한국어</a> · <a href="../zh-hans/meal-cost-calculator.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a> · <a href="../zh-hant/meal-cost-calculator.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></span><!--/langs--></footer></main>
+<script src="../mealcost.js"></script>
+<script>
+(function () {
+  'use strict';
+  var C = window.MealCost, $ = function (id) { return document.getElementById(id); }, T = C.t;
+  var lang = document.documentElement.lang || 'en', S = C.strings(lang), KEY = 'scrimp.web.mealcost' + (S === C.L10N.en ? '' : '.' + lang);
+  var st = { budget: '', cur: S.cur, meals: [] }, uid = 0;
+  try { var s = JSON.parse(localStorage.getItem(KEY) || 'null'); if (s && Array.isArray(s.meals)) st = s; } catch (e) {}
+  function save() { try { localStorage.setItem(KEY, JSON.stringify(st)); } catch (e) {} }
+  function blankLine() { return { name: '', price: '', pkg: '', use: '' }; }
+  function blankMeal() { return { name: '', servings: '4', times: '1', lines: [blankLine(), blankLine()] }; }
+  function m$(v) { return C.money(v, st.cur); }
+  function el(tag, attrs, kids) {
+    var e = document.createElement(tag);
+    for (var k in attrs) { if (k === 'text') e.textContent = attrs[k]; else e.setAttribute(k, attrs[k]); }
+    (kids || []).forEach(function (c) { e.appendChild(c); });
+    return e;
+  }
+  function field(labelText, value, onInput, opts) {
+    var id = 'f' + (++uid), wrap = el('div', opts && opts.cls ? { class: opts.cls } : {});
+    wrap.appendChild(el('label', { for: id, text: labelText }));
+    var inp = el('input', { id: id, autocomplete: 'off', inputmode: opts && opts.text ? 'text' : 'decimal' });
+    if (opts && opts.ph) inp.placeholder = opts.ph;
+    inp.value = value; inp.addEventListener('input', function () { onInput(inp.value); save(); totals(); });
+    wrap.appendChild(inp); return wrap;
+  }
+  var refs = [];
+  function render(focusSel) {
+    var box = $('meals'); box.textContent = ''; refs = [];
+    st.meals.forEach(function (m, mi) {
+      var r = { lines: [] }, card = el('div', { class: 'meal', role: 'group', 'aria-label': T(S.mealN, mi + 1) });
+      var hd = el('div', { class: 'hd' });
+      hd.appendChild(field(S.meal, m.name, function (v) { m.name = v; }, { text: true, ph: S.mealPh }));
+      hd.appendChild(field(S.servings, m.servings, function (v) { m.servings = v; }));
+      hd.appendChild(field(S.times, m.times, function (v) { m.times = v; }));
+      card.appendChild(hd);
+      m.lines.forEach(function (l, li) {
+        var ln = el('div', { class: 'ln' });
+        ln.appendChild(field(S.ing, l.name, function (v) { l.name = v; }, { text: true, cls: 'nm', ph: S.ingPh }));
+        ln.appendChild(field(S.price, l.price, function (v) { l.price = v; }, { ph: S.pricePh }));
+        ln.appendChild(field(S.pkg, l.pkg, function (v) { l.pkg = v; }, { ph: S.pkgPh }));
+        ln.appendChild(field(S.use, l.use, function (v) { l.use = v; }, { ph: '1' }));
+        var x = el('button', { type: 'button', class: 'x', 'aria-label': T(S.rmIng, li + 1), text: '×' });
+        x.addEventListener('click', function () { m.lines.splice(li, 1); save(); render(); });
+        ln.appendChild(x);
+        var lc = el('div', { class: 'lc' }); ln.appendChild(lc); r.lines.push(lc);
+        card.appendChild(ln);
+      });
+      r.tot = el('div', { class: 'tot', 'aria-live': 'polite' }); card.appendChild(r.tot);
+      var row = el('div', { class: 'row' });
+      var add = el('button', { type: 'button', text: S.addIng });
+      add.addEventListener('click', function () { m.lines.push(blankLine()); save(); render({ meal: mi, line: true }); });
+      var rm = el('button', { type: 'button', text: S.rmMeal });
+      rm.addEventListener('click', function () { if (!mealHasData(m) || confirm(S.rmMealQ)) { st.meals.splice(mi, 1); save(); render(); } });
+      row.appendChild(add); row.appendChild(rm); card.appendChild(row);
+      box.appendChild(card); refs.push(r);
+    });
+    totals();
+    if (focusSel) {
+      var card = box.children[focusSel.meal], f = null;
+      if (card) { var lns = card.querySelectorAll('.ln'); f = focusSel.line && lns.length ? lns[lns.length - 1].querySelector('input') : card.querySelector('input'); }
+      if (f) f.focus();
+    }
+  }
+  function mealHasData(m) { return m.name || m.lines.some(function (l) { return l.name || l.price || l.use; }); }
+  function totals() {
+    st.meals.forEach(function (m, mi) {
+      var r = refs[mi]; if (!r) return;
+      m.lines.forEach(function (l, li) {
+        var c = C.lineCost(l), sh = C.lineShop(l);
+        r.lines[li].textContent = (C.num(l.price) && C.num(l.use)) ? T(S.lineCost, m$(c)) + (C.num(l.pkg) ? T(S.lineBuy, Math.ceil(C.num(l.use) / C.num(l.pkg) - 1e-9), m$(sh)) : '') : '';
+      });
+      var sv = C.num(m.servings);
+      r.tot.textContent = T(S.mealTot, m$(C.mealCost(m))) + (sv ? T(S.perSv, m$(C.perServing(m))) : '') + T(S.shop, m$(C.mealShop(m)));
+    });
+    var w = C.week(st.meals, st.budget);
+    $('wk').textContent = m$(w.total);
+    var b = $('wkb'); b.className = 'hint';
+    if (w.left === null) b.textContent = S.noBudget;
+    else if (w.left >= 0) { b.textContent = T(S.left, m$(w.left), m$(w.budget)); b.className = 'under'; }
+    else { b.textContent = T(S.over, m$(-w.left), m$(w.budget)); b.className = 'over'; }
+    $('wks').textContent = w.servings ? T(S.svPlanned, w.servings, m$(w.perServing)) : '';
+  }
+  $('budget').value = st.budget; $('cur').value = st.cur;
+  $('budget').addEventListener('input', function () { st.budget = this.value; save(); totals(); });
+  $('cur').addEventListener('change', function () { st.cur = this.value; save(); totals(); });
+  $('addMeal').addEventListener('click', function () { st.meals.push(blankMeal()); save(); render({ meal: st.meals.length - 1 }); });
+  $('example').addEventListener('click', function () {
+    if (st.meals.some(mealHasData) && !confirm(S.exQ)) return;
+    st.meals = S.ex.map(function (m) { return { name: m[0], servings: m[1], times: m[2], lines: m[3].map(function (l) { return { name: l[0], price: l[1], pkg: l[2], use: l[3] }; }) }; });
+    if (!st.budget) { st.budget = S.budget; $('budget').value = S.budget; }
+    if (S !== C.L10N.en && st.cur !== S.cur) { st.cur = S.cur; $('cur').value = S.cur; }
+    save(); render();
+  });
+  $('clear').addEventListener('click', function () { if (confirm(S.clearQ)) { st = { budget: '', cur: st.cur, meals: [] }; $('budget').value = ''; save(); render(); } });
+  if (!st.meals.length) st.meals.push(blankMeal());
+  render();
+})();
+</script>
+</body></html>

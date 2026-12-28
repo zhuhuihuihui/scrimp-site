@@ -1,0 +1,153 @@
+<!doctype html><html lang="zh-Hans"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>餐费计算器：算出每份和每周的伙食费</title>
+<meta name="description" content="免费餐费计算器：输入食材价格和用量，算出每道菜、每份的成本，以及对照预算的一周总花费。">
+<meta name="apple-itunes-app" content="app-id=6819533583">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Scott Zhu Apps">
+<meta property="og:title" content="餐费计算器：算出每份和每周的伙食费"><meta property="og:description" content="免费餐费计算器：输入食材价格和用量，算出每道菜、每份的成本，以及对照预算的一周总花费。">
+<meta property="og:url" content="https://scottzhu.com/scrimp-site/zh-hans/meal-cost-calculator.html"><meta property="og:image" content="https://scottzhu.com/scrimp-site/shot.jpg">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="餐费计算器：算出每份和每周的伙食费">
+<meta name="twitter:description" content="免费餐费计算器：输入食材价格和用量，算出每道菜、每份的成本，以及对照预算的一周总花费。"><meta name="twitter:image" content="https://scottzhu.com/scrimp-site/shot.jpg">
+<!--hreflang--><link rel="canonical" href="https://scottzhu.com/scrimp-site/zh-hans/meal-cost-calculator.html"><link rel="alternate" hreflang="en" href="https://scottzhu.com/scrimp-site/meal-cost-calculator.html"><link rel="alternate" hreflang="de" href="https://scottzhu.com/scrimp-site/de/meal-cost-calculator.html"><link rel="alternate" hreflang="es" href="https://scottzhu.com/scrimp-site/es/meal-cost-calculator.html"><link rel="alternate" hreflang="fr" href="https://scottzhu.com/scrimp-site/fr/meal-cost-calculator.html"><link rel="alternate" hreflang="ja" href="https://scottzhu.com/scrimp-site/ja/meal-cost-calculator.html"><link rel="alternate" hreflang="ko" href="https://scottzhu.com/scrimp-site/ko/meal-cost-calculator.html"><link rel="alternate" hreflang="zh-Hans" href="https://scottzhu.com/scrimp-site/zh-hans/meal-cost-calculator.html"><link rel="alternate" hreflang="zh-Hant" href="https://scottzhu.com/scrimp-site/zh-hant/meal-cost-calculator.html"><link rel="alternate" hreflang="x-default" href="https://scottzhu.com/scrimp-site/meal-cost-calculator.html"><meta property="og:locale" content="zh_CN"><meta property="og:locale:alternate" content="en_US"><meta property="og:locale:alternate" content="de_DE"><meta property="og:locale:alternate" content="es_ES"><meta property="og:locale:alternate" content="fr_FR"><meta property="og:locale:alternate" content="ja_JP"><meta property="og:locale:alternate" content="ko_KR"><meta property="og:locale:alternate" content="zh_TW"><!--/hreflang-->
+<link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "餐费计算器", "url": "https://scottzhu.com/scrimp-site/zh-hans/meal-cost-calculator.html", "description": "免费餐费计算器：输入食材价格和用量，算出每道菜、每份的成本，以及对照预算的一周总花费。", "applicationCategory": "LifestyleApplication", "operatingSystem": "Any", "browserRequirements": "需要 JavaScript", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Person", "name": "Scott Zhu", "alternateName": "建慧 朱", "url": "https://scottzhu.com/"}, "inLanguage": "zh-Hans"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "zh-Hans", "mainEntity": [{"@type": "Question", "name": "怎么计算一顿饭的成本？", "acceptedAnswer": {"@type": "Answer", "text": "计算一顿饭的成本时，把每种食材的包装价格除以包装规格，再乘以食谱用量。把这道菜的食材加起来，再除以份数，就得到每份成本。"}}, {"@type": "Question", "name": "应该用什么单位？", "acceptedAnswer": {"@type": "Answer", "text": "任何单位都可以，只要包装规格和用量用的是同一个单位：克对克、毫升对毫升，或个数对个数。如果价格已经是按单位计的，包装规格留空即可。"}}, {"@type": "Question", "name": "为什么买菜成本比整道菜成本高？", "acceptedAnswer": {"@type": "Answer", "text": "整道菜成本只算你用掉的部分。买菜成本算的是你必须买下的整包。差额就是还能做别的菜的剩余食材。"}}, {"@type": "Question", "name": "我的数据会被保存吗？", "acceptedAnswer": {"@type": "Answer", "text": "会，你的数据只保存在此浏览器的本地存储中，不会发送到任何地方。清除网站数据或换一个浏览器，计算器会从空白开始。"}}, {"@type": "Question", "name": "便宜晚餐每份多少钱算合适？", "acceptedAnswer": {"@type": "Answer", "text": "在美国，许多用米饭、豆类、鸡蛋、扁豆或意面做的省钱晚餐每份不到 1.50 美元；Scrimp 应用里最便宜的食谱每盘 0.81 美元起（美国平均价格）。国内价格不同，可以用上面的计算器算算自己的。"}}]}</script>
+</head><body><main>
+<nav><a href="./">Scrimp</a><a href="meal-cost-calculator.html">餐费计算器</a><a href="cheap-dinner-ideas.html">便宜晚餐</a><a href="../support">支持</a><a href="../privacy">隐私政策</a></nav>
+<p class="k">免费工具 · 在浏览器中运行</p>
+<h1>餐费计算器</h1>
+<p>算清一顿饭到底花多少钱：每道菜、每份、每周，并对照你的伙食预算。</p>
+
+<section class="calc" aria-label="餐费计算器">
+<div class="bar">
+<div><label for="budget">每周伙食预算</label><input id="budget" inputmode="decimal" placeholder="例如 300" autocomplete="off"></div>
+<div><label for="cur">货币</label><select id="cur"><option value="¥">¥</option><option value="$">$</option><option value="">无</option></select></div>
+</div>
+<div class="sum" aria-live="polite"><div class="hint">本周</div><div class="big" id="wk">¥0.00</div><div id="wkb" class="hint"></div><div id="wks" class="hint"></div></div>
+<div id="meals"></div>
+<div class="row"><button type="button" class="pri" id="addMeal">添加一道菜</button><button type="button" id="example">载入示例</button><button type="button" id="clear">全部清空</button></div>
+<p class="hint">只保存在此浏览器中（本地存储），不会发送到任何地方。</p>
+</section>
+
+<h2>怎么用这个计算器</h2>
+<ol><li>添加一道菜，填写菜名、能做几份，以及这周要做几次。</li>
+<li>每种食材填写你付的价格、包装规格和食谱用量。两者用同一个单位：比如 5 公斤一袋的大米用了 400 克，就填 5000 和 400；30 枚一盒的鸡蛋用了 4 个，就填 30 和 4。如果价格已经是按个或按斤算的，包装规格留空，只填用量。</li>
+<li>每一行、整道菜和每份的成本会随着输入实时更新。用同样的方法添加其他晚餐。</li>
+<li>在顶部填写每周伙食预算，就能看到还剩多少，或者超出了多少。</li></ol>
+<h2>这些数字是什么意思</h2>
+<p><strong>整道菜</strong>是食谱实际用掉部分的成本：价格 ÷ 包装规格 × 用量，所有食材加总。一袋 10 元的豆子用一半，在这道菜里就是 5 元。<strong>每份</strong>是整道菜的成本除以份数。<strong>买菜</strong>是只为这道菜在收银台要付的钱，按整包向上取整；两者的差额是还能做别的菜的剩余食材，所以把剩菜规划进一周能省钱。</p>
+<p><strong>本周</strong>是每道菜的成本乘以做的次数再加总。设了预算，就能看到还剩多少或超出多少，以及所有计划份数的平均每份成本。油、盐这类只用一点的基础调料，每道菜成本很低；想要精确数字就加上，想快速估算就略过。每盘不到 1 美元的点子，可以看看<a href="cheap-dinner-ideas.html">Scrimp 里最便宜的 15 道晚餐</a>。</p>
+
+<h2>常见问题</h2>
+<h3>怎么计算一顿饭的成本？</h3>
+<p>计算一顿饭的成本时，把每种食材的包装价格除以包装规格，再乘以食谱用量。把这道菜的食材加起来，再除以份数，就得到每份成本。</p>
+<h3>应该用什么单位？</h3>
+<p>任何单位都可以，只要包装规格和用量用的是同一个单位：克对克、毫升对毫升，或个数对个数。如果价格已经是按单位计的，包装规格留空即可。</p>
+<h3>为什么买菜成本比整道菜成本高？</h3>
+<p>整道菜成本只算你用掉的部分。买菜成本算的是你必须买下的整包。差额就是还能做别的菜的剩余食材。</p>
+<h3>我的数据会被保存吗？</h3>
+<p>会，你的数据只保存在此浏览器的本地存储中，不会发送到任何地方。清除网站数据或换一个浏览器，计算器会从空白开始。</p>
+<h3>便宜晚餐每份多少钱算合适？</h3>
+<p>在美国，许多用米饭、豆类、鸡蛋、扁豆或意面做的省钱晚餐每份不到 1.50 美元；Scrimp 应用里最便宜的食谱每盘 0.81 美元起（美国平均价格）。国内价格不同，可以用上面的计算器算算自己的。</p>
+
+<div class="cta"><h2 style="margin-top:0">iPhone 完整版</h2><p><strong>Scrimp</strong> 省去了手动输入：它的 120 道食谱已经标好食材价格（美国全国平均价，以美元计，所以总价是接近的估算）。设定家里人数和每周预算，它就安排七顿合适的晚餐，按货架分类写好买菜清单并按实际购买的包装取整，还会优先用掉你的储藏食材。免费下载，含三次免费计划；Scrimp Unlimited 是一次性购买，解锁无限周数、储藏模式和换菜，并移除横幅广告。无需账号，没有订阅。</p><p><a class="btn" href="https://apps.apple.com/app/id6819533583?ct=web-scrimp-zh-hans">在 App Store 下载 Scrimp</a></p></div>
+<p><a href="./">← Scrimp 省钱晚餐计划</a> · <a href="cheap-dinner-ideas.html">便宜晚餐点子</a></p>
+<footer>© 2026 Scott Zhu (App Store 开发者名称: 建慧 朱) · <a href="../privacy">隐私政策</a> · <a href="../support">支持</a> · <a href="https://scottzhu.com/apps.html">更多应用</a><!--langs--><br><span class="langs"><a href="../meal-cost-calculator.html" hreflang="en" lang="en">English</a> · <a href="../de/meal-cost-calculator.html" hreflang="de" lang="de">Deutsch</a> · <a href="../es/meal-cost-calculator.html" hreflang="es" lang="es">Español</a> · <a href="../fr/meal-cost-calculator.html" hreflang="fr" lang="fr">Français</a> · <a href="../ja/meal-cost-calculator.html" hreflang="ja" lang="ja">日本語</a> · <a href="../ko/meal-cost-calculator.html" hreflang="ko" lang="ko">한국어</a> · <span lang="zh-Hans" aria-current="page">简体中文</span> · <a href="../zh-hant/meal-cost-calculator.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></span><!--/langs--></footer></main>
+<script src="../mealcost.js"></script>
+<script>
+(function () {
+  'use strict';
+  var C = window.MealCost, $ = function (id) { return document.getElementById(id); }, T = C.t;
+  var lang = document.documentElement.lang || 'en', S = C.strings(lang), KEY = 'scrimp.web.mealcost' + (S === C.L10N.en ? '' : '.' + lang);
+  var st = { budget: '', cur: S.cur, meals: [] }, uid = 0;
+  try { var s = JSON.parse(localStorage.getItem(KEY) || 'null'); if (s && Array.isArray(s.meals)) st = s; } catch (e) {}
+  function save() { try { localStorage.setItem(KEY, JSON.stringify(st)); } catch (e) {} }
+  function blankLine() { return { name: '', price: '', pkg: '', use: '' }; }
+  function blankMeal() { return { name: '', servings: '4', times: '1', lines: [blankLine(), blankLine()] }; }
+  function m$(v) { return C.money(v, st.cur); }
+  function el(tag, attrs, kids) {
+    var e = document.createElement(tag);
+    for (var k in attrs) { if (k === 'text') e.textContent = attrs[k]; else e.setAttribute(k, attrs[k]); }
+    (kids || []).forEach(function (c) { e.appendChild(c); });
+    return e;
+  }
+  function field(labelText, value, onInput, opts) {
+    var id = 'f' + (++uid), wrap = el('div', opts && opts.cls ? { class: opts.cls } : {});
+    wrap.appendChild(el('label', { for: id, text: labelText }));
+    var inp = el('input', { id: id, autocomplete: 'off', inputmode: opts && opts.text ? 'text' : 'decimal' });
+    if (opts && opts.ph) inp.placeholder = opts.ph;
+    inp.value = value; inp.addEventListener('input', function () { onInput(inp.value); save(); totals(); });
+    wrap.appendChild(inp); return wrap;
+  }
+  var refs = [];
+  function render(focusSel) {
+    var box = $('meals'); box.textContent = ''; refs = [];
+    st.meals.forEach(function (m, mi) {
+      var r = { lines: [] }, card = el('div', { class: 'meal', role: 'group', 'aria-label': T(S.mealN, mi + 1) });
+      var hd = el('div', { class: 'hd' });
+      hd.appendChild(field(S.meal, m.name, function (v) { m.name = v; }, { text: true, ph: S.mealPh }));
+      hd.appendChild(field(S.servings, m.servings, function (v) { m.servings = v; }));
+      hd.appendChild(field(S.times, m.times, function (v) { m.times = v; }));
+      card.appendChild(hd);
+      m.lines.forEach(function (l, li) {
+        var ln = el('div', { class: 'ln' });
+        ln.appendChild(field(S.ing, l.name, function (v) { l.name = v; }, { text: true, cls: 'nm', ph: S.ingPh }));
+        ln.appendChild(field(S.price, l.price, function (v) { l.price = v; }, { ph: S.pricePh }));
+        ln.appendChild(field(S.pkg, l.pkg, function (v) { l.pkg = v; }, { ph: S.pkgPh }));
+        ln.appendChild(field(S.use, l.use, function (v) { l.use = v; }, { ph: '1' }));
+        var x = el('button', { type: 'button', class: 'x', 'aria-label': T(S.rmIng, li + 1), text: '×' });
+        x.addEventListener('click', function () { m.lines.splice(li, 1); save(); render(); });
+        ln.appendChild(x);
+        var lc = el('div', { class: 'lc' }); ln.appendChild(lc); r.lines.push(lc);
+        card.appendChild(ln);
+      });
+      r.tot = el('div', { class: 'tot', 'aria-live': 'polite' }); card.appendChild(r.tot);
+      var row = el('div', { class: 'row' });
+      var add = el('button', { type: 'button', text: S.addIng });
+      add.addEventListener('click', function () { m.lines.push(blankLine()); save(); render({ meal: mi, line: true }); });
+      var rm = el('button', { type: 'button', text: S.rmMeal });
+      rm.addEventListener('click', function () { if (!mealHasData(m) || confirm(S.rmMealQ)) { st.meals.splice(mi, 1); save(); render(); } });
+      row.appendChild(add); row.appendChild(rm); card.appendChild(row);
+      box.appendChild(card); refs.push(r);
+    });
+    totals();
+    if (focusSel) {
+      var card = box.children[focusSel.meal], f = null;
+      if (card) { var lns = card.querySelectorAll('.ln'); f = focusSel.line && lns.length ? lns[lns.length - 1].querySelector('input') : card.querySelector('input'); }
+      if (f) f.focus();
+    }
+  }
+  function mealHasData(m) { return m.name || m.lines.some(function (l) { return l.name || l.price || l.use; }); }
+  function totals() {
+    st.meals.forEach(function (m, mi) {
+      var r = refs[mi]; if (!r) return;
+      m.lines.forEach(function (l, li) {
+        var c = C.lineCost(l), sh = C.lineShop(l);
+        r.lines[li].textContent = (C.num(l.price) && C.num(l.use)) ? T(S.lineCost, m$(c)) + (C.num(l.pkg) ? T(S.lineBuy, Math.ceil(C.num(l.use) / C.num(l.pkg) - 1e-9), m$(sh)) : '') : '';
+      });
+      var sv = C.num(m.servings);
+      r.tot.textContent = T(S.mealTot, m$(C.mealCost(m))) + (sv ? T(S.perSv, m$(C.perServing(m))) : '') + T(S.shop, m$(C.mealShop(m)));
+    });
+    var w = C.week(st.meals, st.budget);
+    $('wk').textContent = m$(w.total);
+    var b = $('wkb'); b.className = 'hint';
+    if (w.left === null) b.textContent = S.noBudget;
+    else if (w.left >= 0) { b.textContent = T(S.left, m$(w.left), m$(w.budget)); b.className = 'under'; }
+    else { b.textContent = T(S.over, m$(-w.left), m$(w.budget)); b.className = 'over'; }
+    $('wks').textContent = w.servings ? T(S.svPlanned, w.servings, m$(w.perServing)) : '';
+  }
+  $('budget').value = st.budget; $('cur').value = st.cur;
+  $('budget').addEventListener('input', function () { st.budget = this.value; save(); totals(); });
+  $('cur').addEventListener('change', function () { st.cur = this.value; save(); totals(); });
+  $('addMeal').addEventListener('click', function () { st.meals.push(blankMeal()); save(); render({ meal: st.meals.length - 1 }); });
+  $('example').addEventListener('click', function () {
+    if (st.meals.some(mealHasData) && !confirm(S.exQ)) return;
+    st.meals = S.ex.map(function (m) { return { name: m[0], servings: m[1], times: m[2], lines: m[3].map(function (l) { return { name: l[0], price: l[1], pkg: l[2], use: l[3] }; }) }; });
+    if (!st.budget) { st.budget = S.budget; $('budget').value = S.budget; }
+    if (S !== C.L10N.en && st.cur !== S.cur) { st.cur = S.cur; $('cur').value = S.cur; }
+    save(); render();
+  });
+  $('clear').addEventListener('click', function () { if (confirm(S.clearQ)) { st = { budget: '', cur: st.cur, meals: [] }; $('budget').value = ''; save(); render(); } });
+  if (!st.meals.length) st.meals.push(blankMeal());
+  render();
+})();
+</script>
+</body></html>
